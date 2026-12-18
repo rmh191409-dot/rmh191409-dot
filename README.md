@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Muhammad Hussain - AI Automation">
+</p>
 Hi, I'm Muhammad Hussain 👋
 
 Aspiring Junior AI Automation Specialist | Make.com | AI Agents | OpenAI
